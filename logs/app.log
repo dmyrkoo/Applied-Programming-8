@@ -1,0 +1,98 @@
+2025-12-16 22:51:28 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-16 22:51:28 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-16 22:51:28 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-16 22:51:28 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-16 22:51:28 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-16 22:51:28 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-16 22:51:28 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-16 22:51:28 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-16 22:51:28 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-16 22:51:28 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-16 22:51:28 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-16 22:51:28 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-16 22:51:28 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-16 22:51:36 [main] INFO  main.Main - Vykonannia komandy: 99
+2025-12-16 22:51:36 [main] INFO  commands.SymuliuvatyPomylkuCommand - Administrator zapustyv symuliatsiiu krytychnoi pomylky.
+2025-12-16 22:51:36 [main] ERROR commands.SymuliuvatyPomylkuCommand - ТЕСТОВА ПОМИЛКА: Це симуляція критичного збою для перевірки надсилання пошти.
+2025-12-16 22:51:36 [main] DEBUG main.Main - Komandu 99 vykonano uspishno.
+2025-12-16 23:01:26 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-16 23:01:26 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-16 23:01:26 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-16 23:01:26 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-16 23:01:26 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-16 23:01:26 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-16 23:01:26 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-16 23:01:26 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-16 23:01:26 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-16 23:01:26 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-16 23:01:26 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-16 23:01:26 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-16 23:01:26 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-16 23:01:48 [main] INFO  main.Main - Vykonannia komandy: 99
+2025-12-16 23:01:48 [main] INFO  commands.SymuliuvatyPomylkuCommand - Administrator zapustyv symuliatsiiu krytychnoi pomylky.
+2025-12-16 23:01:48 [main] ERROR commands.SymuliuvatyPomylkuCommand - ТЕСТОВА ПОМИЛКА: Це симуляція критичного збою для перевірки надсилання пошти.
+2025-12-16 23:01:49 [main] DEBUG main.Main - Komandu 99 vykonano uspishno.
+2025-12-16 23:09:57 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-16 23:09:57 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-16 23:09:57 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-16 23:09:57 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-16 23:09:57 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-16 23:09:57 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-16 23:09:57 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-16 23:09:57 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-16 23:09:57 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-16 23:09:57 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-16 23:09:57 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-16 23:09:57 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-16 23:09:57 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-16 23:10:06 [main] INFO  main.Main - Vykonannia komandy: 99
+2025-12-16 23:10:06 [main] INFO  commands.SymuliuvatyPomylkuCommand - Administrator zapustyv symuliatsiiu krytychnoi pomylky.
+2025-12-16 23:10:06 [main] ERROR commands.SymuliuvatyPomylkuCommand - ТЕСТОВА ПОМИЛКА: Це симуляція критичного збою для перевірки надсилання пошти.
+2025-12-16 23:10:07 [main] DEBUG main.Main - Komandu 99 vykonano uspishno.
+2025-12-16 23:14:02 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-16 23:14:02 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-16 23:14:02 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-16 23:14:02 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-16 23:14:02 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-16 23:14:02 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-16 23:14:02 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-16 23:14:02 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-16 23:14:02 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-16 23:14:02 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-16 23:14:02 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-16 23:14:02 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-16 23:14:02 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-16 23:14:54 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-16 23:14:54 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-16 23:14:54 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-16 23:14:54 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-16 23:14:54 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-16 23:14:54 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-16 23:14:54 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-16 23:14:54 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-16 23:14:54 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-16 23:14:54 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-16 23:14:54 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-16 23:14:54 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-16 23:14:54 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-16 23:15:09 [main] INFO  main.Main - Vykonannia komandy: 99
+2025-12-16 23:15:09 [main] INFO  commands.SymuliuvatyPomylkuCommand - Administrator zapustyv symuliatsiiu krytychnoi pomylky.
+2025-12-16 23:15:09 [main] ERROR commands.SymuliuvatyPomylkuCommand - ТЕСТОВА ПОМИЛКА: Це симуляція критичного збою для перевірки надсилання пошти.
+2025-12-16 23:15:10 [main] DEBUG main.Main - Komandu 99 vykonano uspishno.
+2025-12-17 16:09:28 [main] INFO  services.SkladService - SkladService створено для потяга: Lviv-Kyiv Express
+2025-12-17 16:09:28 [main] INFO  services.SkladService - SkladService created for train: Lviv-Kyiv Express
+2025-12-17 16:09:28 [main] INFO  main.Main - Znaideno fail zberezhenykh danykh. Rozpochato zavantazhennia.
+2025-12-17 16:09:28 [main] INFO  main.Main - Pochatok chytannia z failu...
+2025-12-17 16:09:28 [main] INFO  services.SkladService - Спроба завантажити потяг з файлу
+2025-12-17 16:09:28 [main] INFO  services.SkladService - Attempting to load train from file
+2025-12-17 16:09:28 [main] INFO  utils.FileManager - Спроба завантаження даних з файлу: potiag_data.txt
+2025-12-17 16:09:28 [main] INFO  utils.FileManager - Успішно завантажено потяг з файлу: potiag_data.txt. Кількість вагонів: 1
+2025-12-17 16:09:28 [main] INFO  services.SkladService - Успішно завантажено потяг з файлу. Кількість вагонів: 1
+2025-12-17 16:09:28 [main] INFO  services.SkladService - Successfully loaded train from file. Count: 1
+2025-12-17 16:09:28 [main] INFO  main.Main - Dani uspishno zavantazheno z failu.
+2025-12-17 16:09:28 [main] INFO  main.Main - Systemu iniitsializovano. Zarejestrovano 12 komand.
+2025-12-17 16:09:28 [main] INFO  main.Main - Zapusk prohramy 'Upravlinnia potiahom'
+2025-12-17 16:09:35 [main] INFO  main.Main - Vykonannia komandy: 99
+2025-12-17 16:09:35 [main] INFO  commands.SymuliuvatyPomylkuCommand - Administrator zapustyv symuliatsiiu krytychnoi pomylky.
+2025-12-17 16:09:35 [main] ERROR commands.SymuliuvatyPomylkuCommand - ТЕСТОВА ПОМИЛКА: Це симуляція критичного збою для перевірки надсилання пошти.
+2025-12-17 16:09:38 [main] DEBUG main.Main - Komandu 99 vykonano uspishno.
